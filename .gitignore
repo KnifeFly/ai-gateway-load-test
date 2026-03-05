@@ -1,0 +1,14 @@
+# 二进制文件
+ai-benchtest
+
+# 报告输出
+reports/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
